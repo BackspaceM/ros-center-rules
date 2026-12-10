@@ -271,7 +271,7 @@ def gen_cnlist(out: Path):
 # ---- UT1：按分类下载 domains ---------------------------------------------
 
 UT1_CATS = {
-    "jobsearch": ("jobs", "求职招聘"), "gambling": ("gambling", "赌博博彩"),
+    "jobsearch": ("work", "求职招聘"), "gambling": ("gambling", "赌博博彩"),
     "mixed_adult": ("adult", "成人内容"), "lingerie": ("adult", "成人内容"),
     "bank": ("bank", "银行金融"), "financial": ("finance", "金融理财"),
     "bitcoin": ("finance", "加密货币"), "webmail": ("mail", "邮箱"),
@@ -314,9 +314,9 @@ def gen_ut1(out: Path):
 HAGEZI_LISTS = {
     "multi": "ads", "multi-light": "ads", "multi-pro": "ads",
     "nsfw": "adult", "gambling": "gambling", "social": "social",
-    "native-xiaomi": "telemetry", "native-huawei": "telemetry",
-    "native-apple": "telemetry", "native-samsung": "telemetry",
-    "native-windows": "telemetry", "doh-vpn-proxy-bypass": "proxy",
+    "native-xiaomi": "ads", "native-huawei": "ads",
+    "native-apple": "ads", "native-samsung": "ads",
+    "native-windows": "ads", "doh-vpn-proxy-bypass": "proxy",
 }
 HAGEZI_BASE = "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/{name}-onlydomains.txt"
 
@@ -343,7 +343,7 @@ def gen_hagezi(out: Path):
 
 BM7_BASE = "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/{n}/{n}.list"
 BM7_LISTS = {
-    "Google": "google", "YouTube": "video", "Netflix": "video", "Disney": "video",
+    "Google": "site", "YouTube": "video", "Netflix": "video", "Disney": "video",
     "Telegram": "im", "WhatsApp": "im", "Twitter": "social", "Facebook": "social",
     "Instagram": "social", "TikTok": "social", "GitHub": "dev", "Microsoft": "dev",
     "Apple": "dev", "Steam": "game", "Spotify": "music", "PayPal": "finance",
