@@ -147,6 +147,8 @@ def write_apps_yaml(path: Path, *, groups=None, categories=None, asn_kinds=None,
                 out.append(f"    full: {_flow_list(it['full'], quote=True)}")
             if it.get("cidrs"):
                 out.append(f"    cidrs: {_flow_list(it['cidrs'])}")
+            if it.get("asns"):
+                out.append(f"    asns: {_flow_list(it['asns'])}")
             out.append("")
 
     emit("apps", apps)
@@ -199,19 +201,21 @@ def gen_curated(out: Path):
         raise FileNotFoundError(f"找不到 curated 数据源 {src}")
     d = json.loads(src.read_text(encoding="utf-8"))
     apps = []
-    dom_n = cidr_n = 0
+    dom_n = cidr_n = asn_n = 0
     for a in d.get("apps", []):
         domains = uniq(clean_domain(x) for x in a.get("domains", []) if valid_domain(clean_domain(x)))
         cidrs = uniq(x for x in a.get("cidrs", []) if valid_cidr(x))
+        asns = uniq(int(x) for x in a.get("asns", []) if str(x).isdigit() and int(x) > 0)
         dom_n += len(domains)
         cidr_n += len(cidrs)
+        asn_n += len(asns)
         apps.append({"id": a["id"], "name": a.get("name", a["id"]),
                      "category": a.get("category", "site"),
-                     "domains": domains, "cidrs": cidrs})
+                     "domains": domains, "cidrs": cidrs, "asns": asns})
     write_apps_yaml(out / OUT["curated"], groups=d.get("groups"),
                     categories=d.get("categories"), asn_kinds=d.get("asn_kinds"),
                     apps=apps, note="源: https://github.com/suyijun8182/ros-dpi (MIT)")
-    report("curated", len(apps), dom_n, cidr_n, "含 groups/categories/asn_kinds 骨架")
+    report("curated", len(apps), dom_n, cidr_n, f"含骨架 + {asn_n} ASN→应用映射")
 
 
 # ---- 官方 IP 段类：google / cloudflare / aws / github / cn -----------------
@@ -484,7 +488,7 @@ def main():
 
     out = Path(a.out).resolve()
     out.mkdir(parents=True, exist_ok=True)
-    tmp = out / ".stage"
+    tmp = out / ".stage2"
     tmp.mkdir(exist_ok=True)
 
     targets = a.sources or list(ALL)
