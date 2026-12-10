@@ -21,6 +21,13 @@ ros-center 不再内置规则数据：所有 app → 域名/IP 规则都从本�
 | 9 | aws | `https://raw.githubusercontent.com/BackspaceM/ros-center-rules/main/generated/aws/ip-ranges.yaml` | AWS 官方 IP 段 |
 | 10 | github | `https://raw.githubusercontent.com/BackspaceM/ros-center-rules/main/generated/github/meta.yaml` | GitHub 官方 IP 段 |
 | 11 | cn | `https://raw.githubusercontent.com/BackspaceM/ros-center-rules/main/generated/misakaio/chnroutes2.yaml` | 国内 IP 段兜底 |
+| — | ASN 归属库（非识别库） | `https://iptoasn.com/data/ip2asn-combined.tsv.gz` | IP 段 → ASN 归属；在识别库卡片②「按 IP 认应用」处下载，**不要**粘贴到「新建识别库」 |
+
+### ASN 是怎么认出应用的
+
+- **IP → ASN 归属**：上表的 iptoasn.com 数据（`ip2asn-combined.tsv.gz`），在识别库卡片②下载到本地，每天自动更新。
+- **ASN → 应用**：由 curated 库 `generated/suyijun8182/ros-dpi.yaml` 的 `asns` 字段提供（当前 51 条映射 / 31 个应用）。
+- 没有域名命中时，才按 IP 归属走到 ASN → 应用的映射。
 
 ### 优先级怎么用
 
