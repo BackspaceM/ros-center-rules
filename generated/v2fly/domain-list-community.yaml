@@ -4213,6 +4213,11 @@ apps:
     domains: ["allizom.net", "allizom.org", "bugzilla.org", "detodosparatodos.org", "discovershiretoko.org", "ecmascript.org", "extensionworkshop.com", "foxkeh.com", "foxkeh.jp", "getfirebug.com", "getpersonas.com", "getpocket.com", "hackasaurus.org", "interforest.org", "itisatrap.org", "learningfreedomandtheweb.org", "lizardwrangler.com", "mecha-mozilla.org", "mozaws.net", "mozgcp.net", "mozilla-europe.org", "mozilla-hispano.org", "mozilla-mexico.org", "mozilla.ai", "mozilla.com", "mozilla.community", "mozilla.cz", "mozilla.de", "mozilla.jp", "mozilla.lt", "mozilla.net", "mozilla.org", "mozilla.org.uk", "mozilla.pe", "mozilla.pt", "mozilla.ro", "mozillabd.org", "mozillademos.org", "mozillafactory.org", "mozillafoundation.org", "mozillaignite.org", "mozillalabs.com", "mozillaquebec.org", "mozillazine.jp", "mozillians.org", "mozit.cloud", "mzl.la", "onemozilla.org", "opentimetable.jp", "popcornjs.org", "publicsuffix.org", "seamonkey-project.org", "tb.pro", "thunderbird.net", "thundermail.com", "webmademovies.org"]
     full: ["ads-img.mozilla.org", "ads.mozilla.org", "incoming.telemetry.mozilla.org", "incoming-telemetry.thunderbird.net"]
 
+  - id: "v2_mrbeast"
+    name: "mrbeast"
+    category: "site"
+    domains: ["beastgames.com", "beastphilanthropy.org", "feastables.com", "lunchly.com", "mrbeast.store", "mrbeastburger.com", "mrbeastjobs.com", "themostdangerousgames.com"]
+
   - id: "v2_msi"
     name: "msi"
     category: "site"
@@ -7000,7 +7005,7 @@ apps:
   - id: "v2_xiaomi_ai"
     name: "xiaomi-ai"
     category: "site"
-    domains: ["miaibox.com", "xiaoaiassist.com", "xiaomimimo.com"]
+    domains: ["miaibox.com", "mimo.mi.com", "mimo.xiaomi.com", "xiaoaiassist.com", "xiaomimimo.com"]
 
   - id: "v2_xiaomi_iot"
     name: "xiaomi-iot"
