@@ -764,7 +764,7 @@ apps:
   - id: "v2_binance"
     name: "binance"
     category: "site"
-    domains: ["binance.cc", "binance.charity", "binance.cloud", "binance.co", "binance.com", "binance.info", "binance.me", "binance.net", "binance.org", "binance.us", "binance.vision", "binancecnt.com", "binancezh.be", "binancezh.biz", "binancezh.cc", "binancezh.co", "binancezh.com", "binancezh.info", "binancezh.ink", "binancezh.kim", "binancezh.link", "binancezh.live", "binancezh.mobi", "binancezh.net", "binancezh.pro", "binancezh.sh", "binancezh.top", "binanceapi.com", "binanceru.net", "bmwweb.solutions", "bnappweb.black", "bnbstatic.com", "bnbchain.org", "bntrace.com", "bsappapi.cc", "bsappapi.com", "bscdnweb.com", "nftstatic.com", "saasexch.cc", "saasexch.co", "saasexch.com", "saasexch.info", "saasexch.io"]
+    domains: ["binance.cc", "binance.charity", "binance.cloud", "binance.co", "binance.com", "binance.info", "binance.me", "binance.net", "binance.org", "binance.us", "binance.vision", "binancecnt.com", "binancefuture.com", "binancezh.be", "binancezh.biz", "binancezh.cc", "binancezh.co", "binancezh.com", "binancezh.info", "binancezh.ink", "binancezh.kim", "binancezh.link", "binancezh.live", "binancezh.mobi", "binancezh.net", "binancezh.pro", "binancezh.sh", "binancezh.top", "binanceapi.com", "binanceru.net", "bmwweb.solutions", "bnappweb.black", "bnbstatic.com", "bnbchain.org", "bntrace.com", "bsappapi.cc", "bsappapi.com", "bscdnweb.com", "nftstatic.com", "saasexch.cc", "saasexch.co", "saasexch.com", "saasexch.info", "saasexch.io"]
     full: ["zftksc.cdn-settings.appsflyersdk.com", "zftksc.launches.appsflyersdk.com"]
 
   - id: "v2_bing"
@@ -2580,8 +2580,8 @@ apps:
   - id: "v2_google_deepmind"
     name: "google-deepmind"
     category: "site"
-    domains: ["deepmind.com", "deepmind.google", "geller-pa.googleapis.com", "generativelanguage.googleapis.com", "proactivebackend-pa.googleapis.com", "robinfrontend-pa.googleapis.com", "generativeai.google", "makersuite.google.com", "ai.studio", "aistudio.google.com", "bard.google.com", "gemini.google", "gemini.google.com", "gemini.gstatic.com", "labstailwind.pa.googleapis.com", "notebook.google", "notebook.google.com", "notebooklm.google", "notebooklm.google.com", "jules.google", "jules.google.com", "labs.google", "labs.google.com", "flow.google", "flow.google.com", "aisandbox-pa.googleapis.com", "aicode.googleapis.com", "aida.googleapis.com", "opal.google", "opal.google.com", "antigravity.google", "antigravity.google.com", "antigravity-unleash.goog", "stitch.withgoogle.com", "gemma.ai", "g.ai"]
-    full: ["ai.google.dev", "alkalicore-pa.clients.google.com", "alkalicore-pa.clients6.google.com", "alkalimakersuite-pa.clients.google.com", "alkalimakersuite-pa.clients6.google.com", "webchannel-alkalimakersuite-pa.clients.google.com", "webchannel-alkalimakersuite-pa.clients6.google.com", "geminiweb-pa.clients.google.com", "geminiweb-pa.clients6.google.com", "appsgenaiserver-pa.clients.google.com", "appsgenaiserver-pa.clients6.google.com", "appsgenaiserver-pa.googleapis.com", "cloudaicompanion.googleapis.com", "cloudcode-pa.googleapis.com", "daily-cloudcode-pa.googleapis.com", "notebooklm-pa.googleapis.com", "notebooklm.googleapis.com", "aicode.clients.google.com", "aicode.clients6.google.com", "antigravity-pa.googleapis.com", "antigravity.googleapis.com", "antigravity.static.usercontent.goog"]
+    domains: ["deepmind.com", "deepmind.google", "gemma.ai", "ai.dev", "ai.google.dev", "ai.studio", "aistudio.google.com", "generativeai.google", "makersuite.google.com", "bard.google.com", "gemini.google", "gemini.google.com", "gemini.gstatic.com", "g.ai", "antigravity-unleash.goog", "antigravity.google", "antigravity.google.com", "jules.google", "jules.google.com", "notebook.google", "notebook.google.com", "notebooklm.google", "notebooklm.google.com", "flow.google", "flow.google.com", "labs.google", "labs.google.com", "opal.google", "opal.google.com", "stitch.withgoogle.com"]
+    full: ["alkalicore-pa.clients.google.com", "alkalicore-pa.clients6.google.com", "alkalimakersuite-pa.clients.google.com", "alkalimakersuite-pa.clients6.google.com", "alkalimakersuiteapplets.pa.clients.google.com", "alkalimakersuiteapplets.pa.clients6.google.com", "webchannel-alkalimakersuite-pa.clients.google.com", "webchannel-alkalimakersuite-pa.clients6.google.com", "geller-pa.googleapis.com", "geminiweb-pa.clients.google.com", "geminiweb-pa.clients6.google.com", "generativelanguage.googleapis.com", "proactivebackend-pa.googleapis.com", "robinfrontend-pa.googleapis.com", "appsgenaiserver-pa.clients.google.com", "appsgenaiserver-pa.clients6.google.com", "appsgenaiserver-pa.googleapis.com", "cloudaicompanion.googleapis.com", "cloudcode-pa.googleapis.com", "daily-cloudcode-pa.googleapis.com", "aicode.clients.google.com", "aicode.clients6.google.com", "aicode.googleapis.com", "aida.googleapis.com", "antigravity-pa.googleapis.com", "antigravity.googleapis.com", "antigravity.static.usercontent.goog", "labstailwind.pa.googleapis.com", "notebooklm-pa.googleapis.com", "notebooklm.googleapis.com", "aisandbox-pa.googleapis.com"]
 
   - id: "v2_google_play"
     name: "google-play"
@@ -5243,7 +5243,7 @@ apps:
   - id: "v2_reddit"
     name: "reddit"
     category: "site"
-    domains: ["redd.it", "reddit.app.link", "reddit.com", "redditblog.com", "reddithelp.com", "redditinc.com", "redditmail.com", "redditmedia.com", "redditspace.com", "redditstatic.com", "redditstatus.com", "reddit.map.fastly.net"]
+    domains: ["redd.it", "reddit.app.link", "reddit.com", "redditblog.com", "reddithelp.com", "redditinc.com", "redditmail.com", "redditmedia.com", "redditspace.com", "redditstatic.com", "redditstatus.com", "reddituploads.com", "reddit.map.fastly.net"]
 
   - id: "v2_redhat"
     name: "redhat"
@@ -6588,7 +6588,7 @@ apps:
   - id: "v2_vercel"
     name: "vercel"
     category: "site"
-    domains: ["ai-sdk.dev", "err.sh", "hyper.is", "nextjs.org", "now.sh", "skills.sh", "static.fun", "title.sh", "turborepo.dev", "turborepo.org", "vercel-dns.com", "vercel-insights.com", "vercel-status.com", "vercel-storage.com", "vercel.app", "vercel.blog", "vercel.com", "vercel.dev", "vercel.events", "vercel.live", "vercel.pub", "vercel.sh", "vercel.store", "zeit-world.co.uk", "zeit-world.com", "zeit-world.net", "zeit-world.org", "zeit.co", "zeit.sh", "zeitworld.com", "v0.app", "v0.com"]
+    domains: ["ai-sdk.dev", "err.sh", "hyper.is", "nextjs.org", "now.sh", "skills.sh", "static.fun", "title.sh", "turborepo.dev", "turborepo.org", "vercel-analytics.com", "vercel-dns.com", "vercel-insights.com", "vercel-status.com", "vercel-storage.com", "vercel.app", "vercel.blog", "vercel.com", "vercel.dev", "vercel.events", "vercel.link", "vercel.live", "vercel.pub", "vercel.sh", "vercel.store", "zeit-world.co.uk", "zeit-world.com", "zeit-world.net", "zeit-world.org", "zeit.co", "zeit.sh", "zeitworld.com", "v0.app", "v0.com"]
 
   - id: "v2_verisign"
     name: "verisign"
